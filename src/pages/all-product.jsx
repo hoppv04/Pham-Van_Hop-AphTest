@@ -310,8 +310,8 @@ function AllProduct() {
               </Col>
             </Row>
           </div>
-          <div className="_5msj">
-            <div className="_4euo">
+          <div className="_5msj goods-list">
+            <div className="_4euo has-hover">
               <div className="_8aey">
                 <a href="#" className="block">
                   <img
@@ -503,7 +503,7 @@ function AllProduct() {
               </Col>
             </Row>
           </div>
-          <div className="_5msj">
+          <div className="_5msj engineering-plastics">
             <div className="_4euo">
               <div className="_8aey">
                 <a href="#" className="block">
@@ -721,7 +721,7 @@ function AllProduct() {
               </Col>
             </Row>
           </div>
-          <div className="_5msj">
+          <div className="_5msj engineering-plastics">
             <div className="_4euo">
               <div className="_8aey">
                 <a href="#" className="block">
